@@ -13,8 +13,8 @@ on auto-discovery or force binary mode, which uses the REPL to encode and decode
 the binary bytes. This is used for `.mpy` files.
 
 ```sh
-# Usage: python3 tools/push.py <local> <device_path> [--host IP]
+# Usage: python3 push.py <local> <device_path> [--host IP]
 #
 # Example:
-MATRIXBOX_HOST=192.168.1.10 python3 tools/push.py apps/my_app/code.mpy /my_app/code.mpy
+MATRIXBOX_HOST=192.168.1.10 python3 push.py apps/my_app/code.mpy /my_app/code.mpy
 ```
